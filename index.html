@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="DSPPA 主控与网络化寻呼分控机器码注册码生成工具，支持手动输入和拍照 OCR 识别，浏览器本地即时计算。">
+  <title>DSPPA 注册码生成台</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/ibm-plex-sans-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/ibm-plex-mono-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="DSPPA 注册码生成台首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-name">DSPPA</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-label">注册码生成台</span>
+      </a>
+      <div class="header-status">
+        <span class="status-pill"><i aria-hidden="true"></i>浏览器本地计算</span>
+        <span class="header-version">主控 V12.1 · 分控</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="hero-kicker">DSPPA 网络化广播系统</p>
+          <h1 id="page-title">
+            <span>机器码进来，</span>
+            <span class="hero-outline">注册码出去。</span>
+          </h1>
+        </div>
+        <div class="hero-aside">
+          <div class="hero-aside-rule" aria-hidden="true"></div>
+          <p>主控与网络化寻呼分控分别适配。手动输入机器码，或用手机拍下软件注册窗口，识别完成即返回注册码。</p>
+          <div class="hero-facts" aria-label="工具特性">
+            <span><b>16</b> 位核对</span>
+            <span><b>2</b> 套算法</span>
+            <span><b>0</b> 上传</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="workbench" aria-label="注册码生成工作台">
+        <div class="flow-rail" aria-hidden="true">
+          <span class="flow-step"><b>01</b> 输入机器码</span>
+          <span class="flow-line"><i></i></span>
+          <span class="flow-step"><b>02</b> 本地运算</span>
+          <span class="flow-line"><i></i></span>
+          <span class="flow-step"><b>03</b> 复制注册码</span>
+        </div>
+
+        <div class="workspace">
+          <section class="input-panel" aria-labelledby="input-title">
+            <div class="panel-heading">
+              <div>
+                <h2 id="input-title">机器码</h2>
+                <p>来自软件注册窗口，共 16 位字母与数字</p>
+              </div>
+              <button class="text-button" id="useExample" type="button">填入示例</button>
+            </div>
+
+            <fieldset class="mode-fieldset">
+              <legend class="visually-hidden">选择设备类型</legend>
+              <div class="mode-switch">
+                <label class="mode-option">
+                  <input type="radio" name="kind" value="main" checked>
+                  <span class="mode-card">
+                    <b>主控</b>
+                    <small>网络化整合版本 V12.1</small>
+                    <i class="mode-check" aria-hidden="true"></i>
+                  </span>
+                </label>
+                <label class="mode-option">
+                  <input type="radio" name="kind" value="sub">
+                  <span class="mode-card">
+                    <b>分控</b>
+                    <small>网络化寻呼分控</small>
+                    <i class="mode-check" aria-hidden="true"></i>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="code-group">
+              <label class="field-label" for="machineCode">输入 16 位机器码</label>
+              <div class="code-field" id="codeField">
+                <input
+                  id="machineCode"
+                  type="text"
+                  inputmode="text"
+                  maxlength="19"
+                  autocomplete="off"
+                  autocapitalize="characters"
+                  autocorrect="off"
+                  spellcheck="false"
+                  placeholder="XXXX-XXXX-XXXX-XXXX"
+                  aria-describedby="inputHint"
+                >
+                <button id="clearInput" class="clear-button" type="button" aria-label="清空机器码" hidden>
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+                </button>
+              </div>
+              <div class="input-meta">
+                <p id="inputHint">输入时自动补充分隔符</p>
+                <span id="charCount">0 / 16</span>
+              </div>
+            </div>
+
+            <div class="ocr-zone" id="ocrZone">
+              <input id="ocrFile" type="file" accept="image/*" capture="environment" hidden>
+              <button class="ocr-trigger" id="ocrTrigger" type="button">
+                <span class="ocr-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32"><path d="M6 11.5h4l1.8-3h8.4l1.8 3h4v13H6z"/><circle cx="16" cy="17.5" r="4"/></svg>
+                </span>
+                <span class="ocr-copy">
+                  <strong>拍照识别机器码</strong>
+                  <small>可直接拍照，也可拖入图片或粘贴截图</small>
+                </span>
+                <span class="ocr-action">打开相机</span>
+              </button>
+
+              <div class="ocr-progress" id="ocrProgress" hidden>
+                <div class="ocr-preview"><img id="ocrPreview" alt="待识别的机器码图片"></div>
+                <div class="ocr-progress-body">
+                  <div class="ocr-progress-line">
+                    <span id="ocrStatus">正在准备识别…</span>
+                    <b id="ocrPercent">0%</b>
+                  </div>
+                  <div class="progress-track" role="progressbar" aria-label="OCR 识别进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                    <i id="ocrProgressBar"></i>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ocr-result" id="ocrResult" hidden>
+                <div class="ocr-preview"><img id="ocrResultPreview" alt="已识别的机器码图片"></div>
+                <div class="ocr-result-body">
+                  <p id="ocrResultText"></p>
+                  <details id="ocrRawDetails">
+                    <summary>查看识别原文</summary>
+                    <pre id="ocrRawText"></pre>
+                  </details>
+                </div>
+                <button class="ocr-retry" id="ocrRetry" type="button">重新识别</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="output-panel" aria-labelledby="output-title">
+            <div class="output-topline">
+              <div class="output-label">
+                <span class="output-dot" aria-hidden="true"></span>
+                <h2 id="output-title">注册码</h2>
+              </div>
+              <span class="output-kind" id="outputKind">主控 · V12.1</span>
+            </div>
+
+            <div class="output-stage" id="outputStage" data-empty="true" aria-live="polite" aria-atomic="true">
+              <div class="output-code" id="outputCode">
+                <span class="output-placeholder">等待输入<span class="placeholder-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>
+              </div>
+              <p class="output-status" id="outputStatus">机器码填满 16 位后立即生成</p>
+            </div>
+
+            <div class="output-actions">
+              <button class="copy-button" id="copyButton" type="button" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="1.5"/><path d="M16 8V6.5A1.5 1.5 0 0 0 14.5 5h-8A1.5 1.5 0 0 0 5 6.5v8A1.5 1.5 0 0 0 6.5 16H8"/></svg>
+                <span id="copyButtonLabel">复制注册码</span>
+              </button>
+              <span class="output-local"><i aria-hidden="true"></i>即时生成，不保存记录</span>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="usage" aria-labelledby="usage-title">
+        <div class="usage-heading">
+          <h2 id="usage-title">出码前，核对三件事</h2>
+          <p>输入和识别结果都可以继续编辑；注册码会随输入实时更新。</p>
+        </div>
+        <div class="usage-grid">
+          <article class="usage-item">
+            <span class="usage-number">01</span>
+            <h3>先选对类型</h3>
+            <p>主控使用 V12.1 算法，分控使用网络化寻呼算法。两套机器码外形相似，类型不能混用。</p>
+          </article>
+          <article class="usage-item">
+            <span class="usage-number">02</span>
+            <h3>再核对识别结果</h3>
+            <p>OCR 会纠正 O、I、S、Z 等明显误识字符。字母 B 与数字 8 外形接近，填入后请对照原图确认。</p>
+          </article>
+          <article class="usage-item">
+            <span class="usage-number">03</span>
+            <h3>最后复制注册码</h3>
+            <p>主控结果为四组字符并带连字符；分控结果为 16 位数字或字母。点击复制即可粘贴到软件中。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>算法由仓库内 Python 源码逐行移植，计算与 OCR 均在浏览器本地执行；首次拍照识别会下载 OCR 识别组件。</p>
+      <a href="https://github.com/muskf/dsppa" target="_blank" rel="noreferrer">github.com/muskf/dsppa</a>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

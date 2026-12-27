@@ -1,0 +1,246 @@
+{
+  "generatedBy": "tests/generate_vectors.py",
+  "seed": 20261227,
+  "cases": [
+    {
+      "machineCode": "32B3-78D8-379C-7C38",
+      "main": "JH89-R8AE-PHC8-GZ8N",
+      "sub": "4858A377E81CCC32"
+    },
+    {
+      "machineCode": "6DAE-E52F-3FB0-78D4",
+      "main": "XZ8D-DMHN-UARF-F3MV",
+      "sub": "A4C5BE7F1F18E06D"
+    },
+    {
+      "machineCode": "7AA6-FA26-1F51-88CC",
+      "main": "C8C8-FI8G-RB18-MDQB",
+      "sub": "BCDAB65F16E8017A"
+    },
+    {
+      "machineCode": "4BE8-F59C-14E6-31E3",
+      "main": "DUVJ-EL38-9UUH-R1GY",
+      "sub": "93D5F854AC51B64B"
+    },
+    {
+      "machineCode": "47C8-4C99-A4CA-4F39",
+      "main": "C68B-6CBZ-Y7M8-KZBI",
+      "sub": "496CD8E4A92F9A47"
+    },
+    {
+      "machineCode": "3772-E41C-B1C5-D487",
+      "main": "Q78P-B8FL-8VW8-EP4V",
+      "sub": "F7C462F12CB49537"
+    },
+    {
+      "machineCode": "2990-4BA0-35E7-0929",
+      "main": "K888-W8HN-8F8F-U82H",
+      "sub": "596B80759069B729"
+    },
+    {
+      "machineCode": "A8BF-552C-E109-D8B7",
+      "main": "I8EW-8UTZ-AQDT-MAPK",
+      "sub": "C775AFA11CB859A8"
+    },
+    {
+      "machineCode": "EBA9-7A59-3EBF-F2E4",
+      "main": "V888-XMG7-BJQY-I83W",
+      "sub": "945AB97E6992EFEB"
+    },
+    {
+      "machineCode": "3794-A555-B09F-C0C3",
+      "main": "RM8V-H91Z-RZS8-NPVM",
+      "sub": "B38584F065A0CF37"
+    },
+    {
+      "machineCode": "BDCE-E4E4-3C7C-8053",
+      "main": "XB8K-M8GR-8ZPK-AIKP",
+      "sub": "23C4DE7CD4E02CBD"
+    },
+    {
+      "machineCode": "727A-B241-5C18-81B4",
+      "main": "MRQE-91JL-YI3Z-7Q5R",
+      "sub": "C4926A1C71E14872"
+    },
+    {
+      "machineCode": "D396-5618-B9A3-9DB1",
+      "main": "A8RH-84Y8-FL8D-Y8BB",
+      "sub": "C17686F928FDF3D3"
+    },
+    {
+      "machineCode": "1599-12D3-8025-E978",
+      "main": "8E8A-GJY8-CTTG-T1MS",
+      "sub": "083289C0E3897515"
+    },
+    {
+      "machineCode": "F0B2-7405-7AB7-6615",
+      "main": "FXQI-UBUG-8NP8-ZQ4N",
+      "sub": "6554A23A3506E7F0"
+    },
+    {
+      "machineCode": "4604-CEAD-90D7-5D92",
+      "main": "LV8D-Q89S-8PWV-ZUDC",
+      "sub": "E2EE14D09D3D8746"
+    },
+    {
+      "machineCode": "7059-A320-0647-A914",
+      "main": "K88W-L4M8-CE8X-E1RT",
+      "sub": "6483494610C91770"
+    },
+    {
+      "machineCode": "F0C2-A93C-9F54-51DB",
+      "main": "W9VZ-J8RD-8HXT-UW1A",
+      "sub": "AB89D2DF0C3104F0"
+    },
+    {
+      "machineCode": "E252-1E5F-7166-980E",
+      "main": "AW82-U4VR-8R68-JW8X",
+      "sub": "7E3E42316FF836E2"
+    },
+    {
+      "machineCode": "912F-3A58-B812-47A8",
+      "main": "ZS8A-BFDT-TV8C-48NL",
+      "sub": "D81A3FF868274291"
+    },
+    {
+      "machineCode": "8203-2A48-30C3-56AB",
+      "main": "TG8G-W8FR-8ER8-XE83",
+      "sub": "DB0A137078369382"
+    },
+    {
+      "machineCode": "D742-10A4-331B-85DE",
+      "main": "DS8F-XUMP-QD84-MGU8",
+      "sub": "AE30527394E54BD7"
+    },
+    {
+      "machineCode": "DBBE-AE63-1AF0-F397",
+      "main": "IF83-PBWA-UDC8-XY8R",
+      "sub": "E78EAE5A5393A0DB"
+    },
+    {
+      "machineCode": "ED05-E6CC-4614-3504",
+      "main": "LWRL-KL38-1SVD-A4WI",
+      "sub": "74C61506FC5544ED"
+    },
+    {
+      "machineCode": "6863-DDA2-E4A7-7037",
+      "main": "YG8L-88TE-8QES-P8MI",
+      "sub": "47FD73A49210F768"
+    },
+    {
+      "machineCode": "1A9F-958A-88B9-6B68",
+      "main": "U7Y6-A8MV-ZT8K-Z8WP",
+      "sub": "18B58FC8BA0BE91A"
+    },
+    {
+      "machineCode": "2166-8AFE-736C-01B9",
+      "main": "5G83-H6WJ-UBL8-T28K",
+      "sub": "C9AA7633CE613C21"
+    },
+    {
+      "machineCode": "4F8F-6131-95B3-BBAD",
+      "main": "CVSC-781Z-UETT-FQ8M",
+      "sub": "DD419FD501DBE34F"
+    },
+    {
+      "machineCode": "65DB-F1C4-CF82-EBE6",
+      "main": "NJSR-78XP-PTI8-K8LN",
+      "sub": "96D1CB8FF48BD265"
+    },
+    {
+      "machineCode": "2735-F6A4-49D2-EBF0",
+      "main": "9M8V-48DG-8KT8-SV8G",
+      "sub": "80D62509948B8227"
+    },
+    {
+      "machineCode": "65D6-33E3-57EA-805D",
+      "main": "M8FH-DU2W-JR84-JL6P",
+      "sub": "2D13C617D3E0BA65"
+    },
+    {
+      "machineCode": "EBDE-03EE-A7CB-74A6",
+      "main": "G7U3-8MG8-NM8R-S5P8",
+      "sub": "D623CEE7DE149BEB"
+    },
+    {
+      "machineCode": "5764-7465-906B-78D1",
+      "main": "MH8N-H6RQ-VQF8-D7ZV",
+      "sub": "A15474D055183B57"
+    },
+    {
+      "machineCode": "BEA3-5BEA-87DF-FB53",
+      "main": "VRRJ-BMWU-UXVS-GBYP",
+      "sub": "237BB3C7DA9B8FBE"
+    },
+    {
+      "machineCode": "DBF1-FF28-D5A2-6CF9",
+      "main": "WZWS-VMXR-81PQ-ZBGM",
+      "sub": "89DFE195180CF2DB"
+    },
+    {
+      "machineCode": "A615-B729-4B2D-B698",
+      "main": "1ATN-VNYQ-CD86-YM87",
+      "sub": "E897050B19D67DA6"
+    },
+    {
+      "machineCode": "B0B1-B721-9FA6-7050",
+      "main": "LRVN-MMUL-8DLU-MDTD",
+      "sub": "2097A1DF1110F6B0"
+    },
+    {
+      "machineCode": "C646-4D25-F29A-C9A1",
+      "main": "6Q8R-WCZW-JPWZ-T8BZ",
+      "sub": "D16D56B215A9CAC6"
+    },
+    {
+      "machineCode": "B1A5-B7F6-271F-1720",
+      "main": "A78I-K8V8-SL6S-B87B",
+      "sub": "5097B567C6774FB1"
+    },
+    {
+      "machineCode": "6854-3DA3-8F7E-2380",
+      "main": "HHCE-5ZCQ-BI8S-58RD",
+      "sub": "F01D44CF93432E68"
+    },
+    {
+      "machineCode": "A923-B40B-C567-B4B7",
+      "main": "MD8G-2FI8-ZE8B-L4WM",
+      "sub": "C79433853BD437A9"
+    },
+    {
+      "machineCode": "0E8C-BBD5-C9A1-4B25",
+      "main": "ZMH8-PURZ-IVD7-BVVV",
+      "sub": "559B9C89E52BF10E"
+    },
+    {
+      "machineCode": "86C3-6133-B29C-C2A5",
+      "main": "YV82-68BZ-PLBU-FGPW",
+      "sub": "D541D3F203A2CC86"
+    },
+    {
+      "machineCode": "E678-7922-9720-E664",
+      "main": "ZP8D-E2VY-8MRN-SV8W",
+      "sub": "145968D7128670E6"
+    },
+    {
+      "machineCode": "F45B-9375-DC27-3800",
+      "main": "IFWC-PBEU-5E8N-INE8",
+      "sub": "70B34B9C455877F4"
+    },
+    {
+      "machineCode": "A116-259E-EF51-3C04",
+      "main": "N2WC-R18E-8DE8-JA8E",
+      "sub": "740506AFAE5C01A1"
+    },
+    {
+      "machineCode": "23BD-91A7-A40E-EA1A",
+      "main": "3R88-W8LP-8XM1-38VB",
+      "sub": "6AB1ADE4978A5E23"
+    },
+    {
+      "machineCode": "9425-29F1-74D0-8CE5",
+      "main": "QD8Y-Z8ZY-8JM8-X58I",
+      "sub": "95093534C1EC8094"
+    }
+  ]
+}

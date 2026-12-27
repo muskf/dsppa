@@ -1,0 +1,11 @@
+{
+  "name": "dsppa-registration-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DSPPA 主控 / 分控注册码网页工具，支持手动输入与拍照 OCR",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 4173"
+  }
+}
